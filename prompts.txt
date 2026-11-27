@@ -1,3 +1,9 @@
  create a game like red dead redemption 2 in html 
 
  create a game like minecraft with pure html
+
+
+ can you create an realistic game where we spawn on an isolated island and need to gatther stuff from surroundings
+
+plz make it only in  pure java or pure python
+it must be somewhat like minecraft but better graphics
